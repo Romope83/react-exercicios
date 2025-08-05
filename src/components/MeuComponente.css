@@ -1,0 +1,18 @@
+
+.meu-componente {
+  background-color: #464945;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.meu-componente h1 {
+  color: #e9dada;
+  font-size: 2rem;
+}
+
+.meu-componente p {
+  color: #9e9999;
+  font-size: 1.1rem;
+}
+
